@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "http://www.maison-muller.com/*"
+  to = "https://www.maison-muller.com/:splat"
+  status = 301
+  force = true
