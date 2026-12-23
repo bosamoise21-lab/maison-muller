@@ -48,6 +48,9 @@ function ContactSection() {
         <a className="contact-email" href="mailto:moisebosa21@email.com.fr">
           moisebosa21@email.com.fr <Icon name="arrow" size={17} />
         </a>
+        <address className="contact-address">
+          Limete, Kwela 49B, Nzadi, Kinshasa, RDC
+        </address>
       </div>
       <form
         className="contact-form"

@@ -11,6 +11,9 @@ function SiteFooter() {
         </span>
       </a>
       <p>Des lieux à vivre, des histoires à écrire.</p>
+      <address className="footer-address">
+        Limete, Kwela 49B, Nzadi, Kinshasa, RDC
+      </address>
       <a className="footer-admin" href="#admin">Administration</a>
       <span>© 2026 Maison MULLER</span>
     </footer>

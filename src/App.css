@@ -738,6 +738,18 @@
   transition: color 180ms ease;
 }
 
+.contact-address,
+.footer-address {
+  color: var(--muted);
+  font-size: 10px;
+  font-style: normal;
+  line-height: 1.7;
+}
+
+.contact-address {
+  margin-top: 18px;
+}
+
 .contact-form {
   display: flex;
   flex-direction: column;
