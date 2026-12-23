@@ -1187,7 +1187,7 @@
 .whatsapp-button {
   position: fixed;
   right: 24px;
-  bottom: 24px;
+  bottom: 82px;
   z-index: 20;
   display: inline-flex;
   min-height: 52px;
@@ -1611,7 +1611,7 @@
 
   .whatsapp-button {
     right: 16px;
-    bottom: 16px;
+    bottom: 78px;
     width: 52px;
     padding: 0;
     justify-content: center;
